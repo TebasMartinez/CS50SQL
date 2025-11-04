@@ -33,5 +33,19 @@
 <summary> 
 
 ### Week 1 - [Relating](https://cs50.harvard.edu/sql/weeks/1/) </summary>
-
+- Relationships:
+  - One to one.
+  - One to many.
+  - Many to many.
+- Subqueries.
+- Joins.
+  - INNER, LEFT, RIGHT, FULL
+  - NATURAL JOIN
+- Sets.
+  - UNION
+  - INTERESCT
+  - EXCEPT
+- Groups.
+  - GROUP BY
+  - HAVING
 </details>
